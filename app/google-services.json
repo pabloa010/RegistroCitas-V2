@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "611690088874",
+    "project_id": "testregistrocitas",
+    "storage_bucket": "testregistrocitas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611690088874:android:02e7531ce8092984f043d3",
+        "android_client_info": {
+          "package_name": "com.example.registrocitas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCz1TtKzu8nIhM4LZbAoExg9tM6wJKQtwo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
